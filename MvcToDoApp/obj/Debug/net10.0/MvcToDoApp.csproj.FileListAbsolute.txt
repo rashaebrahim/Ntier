@@ -95,3 +95,4 @@ C:\Users\TECHNO\Documents\MvcTodoApp\MvcToDoApp\bin\Debug\net10.0\MvcToDoApp.run
 C:\Users\TECHNO\Documents\MvcTodoApp\MvcToDoApp\bin\Debug\net10.0\MvcToDoApp.pdb
 C:\Users\TECHNO\Documents\MvcTodoApp\MvcToDoApp\obj\Debug\net10.0\MvcToDoApp.genruntimeconfig.cache
 C:\Users\TECHNO\Documents\MvcTodoApp\MvcToDoApp\obj\Debug\net10.0\ref\MvcToDoApp.dll
+C:\Users\TECHNO\Documents\MvcTodoApp\MvcToDoApp\obj\Debug\net10.0\MvcToDoApp.sourcelink.json
